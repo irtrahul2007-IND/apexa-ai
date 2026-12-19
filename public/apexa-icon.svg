@@ -1,0 +1,12 @@
+<svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="apexaShieldGrad" x1="6" y1="4" x2="34" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+  </defs>
+  <path d="M20 3.5L33 8.5V19.5C33 27.6 27.5 33.9 20 36.5C12.5 33.9 7 27.6 7 19.5V8.5L20 3.5Z" fill="url(#apexaShieldGrad)" />
+  <path d="M13.5 23.5L20 16.5L26.5 23.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M15.5 28L20 23L24.5 28" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.9" />
+  <path d="M20 8.5L21.1 11.4L24 12.5L21.1 13.6L20 16.5L18.9 13.6L16 12.5L18.9 11.4L20 8.5Z" fill="#FFFFFF" />
+</svg>
